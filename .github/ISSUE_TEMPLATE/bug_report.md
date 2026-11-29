@@ -1,7 +1,7 @@
 ---
 name: Bug report (playtest)
 about: Something broke or felt wrong in the Hearth alpha
-title: "[alpha 0.3] "
+title: "[alpha] "
 labels: bug, playtest
 ---
 
@@ -11,7 +11,11 @@ labels: bug, playtest
 
 **How to see it again** (if you know): what you clicked, what the valley was doing, the year and day.
 
-**Version:** Alpha 0.3 (web, hearth.skirnirstudios.com)
+**Where you played:** (keep the one that is yours, delete the other)
+- Alpha 0.4 on itch.io
+- Alpha 0.3 on hearth.skirnirstudios.com
+
+The badge on the title screen and in the ☰ menu says which alpha it is.
 
 **Browser and device:** (for example Chrome on Windows, Safari on iPhone)
 
