@@ -1,9 +1,10 @@
 # Hearth: playtest reports
 
 This repository is only for reporting bugs and sharing feedback on **Hearth**, the browser game from Skirnir Studios,
-during its playtest (**Alpha 0.3**). The game's code is not here.
+during its playtest (**Alpha 0.5**). The game's code is not here.
 
-- **Play the alpha:** <https://hearth.skirnirstudios.com/>
+- **Play the alpha:** <https://skirnirstudios.itch.io/hearth> (Alpha 0.5)
+- **An older build:** <https://hearth.skirnirstudios.com/> (Alpha 0.3)
 - **About the game:** <https://skirnirstudios.com/hearth/>
 
 ## Reporting a bug
